@@ -68,6 +68,7 @@ public class MinHeap {
     // - - - - Public Heap-Operations - - - -
     /**
      * add parameter to the heap
+     * 
      * @param key to be added
      */
     public void add(int key) {
@@ -84,6 +85,7 @@ public class MinHeap {
 
     /**
      * return the minimum key
+     * 
      * @return the first element of keys
      */
     public int getMin() {
